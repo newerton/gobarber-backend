@@ -23,7 +23,7 @@
     "express-async-errors": "^3.1.1",
     "express-handlebars": "^10.0.1",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.5",
     "multer": "^2.5.0",
     "nodemailer": "^10.6.6",
     "nodemailer-express-handlebars": "^7.0.0",
